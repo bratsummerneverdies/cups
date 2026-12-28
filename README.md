@@ -120,7 +120,7 @@ WidgetKit with an App Intent configuration that holds the widget key. It uses a 
 ## Run it
 
 ```sh
-git clone https://github.com/ellemakesthings/cups.git
+git clone https://github.com/bratsummerneverdies/cups.git
 cd cups/browser
 python3 -m http.server 8000
 ```

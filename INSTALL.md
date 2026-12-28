@@ -5,7 +5,7 @@ Play it in your browser right now: **https://ellejansick.com/playground/cups/pla
 Or get the code (you need `git`, and Python 3 for the web app):
 
 ```sh
-git clone https://github.com/ellemakesthings/cups.git
+git clone https://github.com/bratsummerneverdies/cups.git
 cd cups
 ```
 
