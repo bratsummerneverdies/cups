@@ -1,6 +1,6 @@
 # Install guide
 
-Play it in your browser right now: **https://code-sketches-cyan.vercel.app/cups/play/**
+Play it in your browser right now: **https://ellejansick.com/playground/cups/play/**
 
 Or get the code (you need `git`, and Python 3 for the web app):
 
@@ -26,7 +26,7 @@ Then open **http://localhost:8000** in Chrome.
 
 | Add to the address | Does |
 | --- | --- |
-| `?demo=1` | Fills six weeks of sample coffee. **It replaces anything logged in that browser** |
+| `?demo=1` | Opens six weeks of sample coffee. It lives in its own database, so your own cups are never touched |
 | `?friends=demo#/friends` | Shows the Friends tab with sample friends |
 
 The camera button needs `https` (a hosted link) or `localhost`.
@@ -71,9 +71,9 @@ With a free Apple account, the app stops opening after 7 days; plug in and press
 
 | Problem | Fix |
 | --- | --- |
-| Friends says "Almost ready" | `config.js` (web) or `Config.swift` (iPhone) still has empty values. See step 2 |
+| Friends says "Opening soon" | `config.js` (web) or `Config.swift` (iPhone) still has empty values. See step 2 |
 | No sign-in email | Check spam. The built-in email is rate-limited; wait a few minutes |
 | The email has a link but no code | Step 2.3: add `{{ .Token }}` to the Magic Link template |
 | Widget says "Add your key" | Paste the widget key from Cups ▸ Friends (or `demo`) |
-| Remove background is slow the first time | It downloads the cutter once (about 40 MB); after that it takes a few seconds |
+| Remove background is slow the first time | It downloads the cutter once (about 56 MB); after that it takes a few seconds |
 | No stamp sound | Check the mute button on Today and the phone's silent switch |
